@@ -1,0 +1,31 @@
+# Archivos y directorios que no deben incluirse en la imagen Docker
+
+# Archivos de sistema
+.git
+.github
+.gitignore
+.DS_Store
+
+# Archivos de entorno (excepto el ejemplo)
+.env
+
+# Archivos de dependencias
+node_modules
+
+# Archivos de logs
+logs
+*.log
+npm-debug.log*
+
+# Archivos de Docker
+Dockerfile
+docker-compose.yml
+docker-setup.sh
+.dockerignore
+
+# Archivos de documentación
+README-docker.md
+
+# Otros archivos que no son necesarios en la imagen
+*.md
+!README.md

@@ -1,0 +1,25 @@
+{
+  "name": "komga-anilist-sync",
+  "version": "1.0.0",
+  "description": "Sincronización automática entre Komga y AniList",
+  "main": "src/cron-sync.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cron-sync.js",
+    "sync-now": "node src/manual-sync.js",
+    "dev": "node --watch src/cron-sync.js",
+    "setup-auth": "node src/setup-auth.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.18.0",
+    "eventsource": "^2.0.2",
+    "dotenv": "^16.3.0",
+    "node-cron": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "author": "Tu nombre",
+  "license": "MIT"
+}

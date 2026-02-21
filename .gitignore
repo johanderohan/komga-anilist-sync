@@ -1,0 +1,26 @@
+# Variables de entorno - NUNCA commitear
+.env
+.env.local
+.env.*.local
+
+# Datos en tiempo de ejecución (tokens OAuth y estado de sincronización)
+data/
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Archivos de copia de seguridad
+*.bak
+*.backup
+
+# Archivos generados temporalmente
+cron-config-example.txt
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db

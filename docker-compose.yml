@@ -1,0 +1,21 @@
+services:
+  komga-anilist-sync:
+    build: .
+    container_name: komga-anilist-sync
+    restart: unless-stopped
+    ports:
+      - "9877:9877"
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      # Configuración opcional (no sensible)
+      - LOG_LEVEL=info
+      - AUTH_PORT=9877
+
+      # Configuración avanzada
+      - RATE_LIMIT_DELAY=3000
+      - MAX_RECONNECT_ATTEMPTS=10
+      - RECONNECT_INTERVAL=5000
+      - VALIDATION_DELAY=0
